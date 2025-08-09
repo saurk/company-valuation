@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fred"
+version = "0.1.0"
+description = "Utilities for fetching and visualizing macroeconomic indicators from FRED"
+authors = [ { name = "Your Name" } ]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "requests",
+    "pandas",
+    "plotly",
+    "streamlit",
+    "python-dotenv",
+    "watchdog>=6.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["black", "isort", "flake8", "mypy", "pytest", "pytest-cov"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fred*"]
+
+[tool.black]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+
+[tool.flake8]
+max-line-length = 100
+
+[tool.pytest.ini_options]
+python_files = ["tests.py", "test_*.py", "*_tests.py"]
+addopts = "-q"

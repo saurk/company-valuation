@@ -1,0 +1,68 @@
+# --- Project Git Ignore ---
+
+# Never commit secrets
+.env
+.env.*
+!.env.example
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compiled extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+*.egg
+wheels/
+
+# Logs / debug
+*.log
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Tooling
+.pyre/
+.pytype/
+.dmypy.json
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data/output (add specific folders if created)
+/data/
+outputs/
+
+# Ignore docker artifacts
+*.tar
+
+# Optional: uncomment if you generate these
+# uv.lock  # (Keep uv.lock tracked for reproducible builds; it's NOT ignored)
+
